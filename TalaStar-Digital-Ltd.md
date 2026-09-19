@@ -1,0 +1,5 @@
+**Kristal Jane Orbiso Apurado** is a Filipina registered nurse, healthcare researcher and technology entrepreneur based in the United Kingdom. She is a director of **TalaStar Digital Ltd**, a British technology and research company incorporated in 2026. Her professional interests include nursing, respiratory care, patient safety, digital health, artificial intelligence and healthcare technology.
+
+### Early life and education
+
+Apurado studied nursing at the **University of San Jose–Recoletos** in Cebu, Philippines. Philippine Professional Regulation Commission records identify her as a U.S.J.-Recoletos graduate who passed the **December 2013 Philippine Nurse Licensure Examination**. ([[Public Records Commission](https://www.prc.gov.ph/uploaded/documents/NURS1213ra_Cebu_comp.pdf?utm_source=chatgpt.com)][2])
